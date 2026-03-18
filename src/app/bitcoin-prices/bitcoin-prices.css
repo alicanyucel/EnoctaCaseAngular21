@@ -1,0 +1,113 @@
+.bitcoin-prices-container {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  color: white;
+}
+
+.bitcoin-prices-container h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  margin-top: 0;
+  font-weight: 600;
+  text-align: center;
+}
+
+.prices-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.price-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.price-card:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.4);
+  transform: translateY(-5px);
+}
+
+.prices-grid.highlighted .price-card {
+  animation: highlight-pulse 0.5s ease-out;
+}
+
+@keyframes highlight-pulse {
+  0% {
+    background: rgba(255, 255, 255, 0.4);
+    border-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+  }
+  50% {
+    background: rgba(255, 255, 255, 0.3);
+    border-color: rgba(255, 255, 255, 0.6);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+  }
+  100% {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.2);
+    box-shadow: none;
+  }
+}
+
+.currency-symbol {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.price-value {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  word-break: break-word;
+}
+
+.currency-code {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+.refresh-text {
+  text-align: center;
+  font-size: 0.85rem;
+  opacity: 0.8;
+  margin: 0;
+  margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+  .bitcoin-prices-container {
+    padding: 20px;
+  }
+
+  .bitcoin-prices-container h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+  }
+
+  .prices-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .price-card {
+    padding: 15px;
+  }
+
+  .price-value {
+    font-size: 1.3rem;
+  }
+}

@@ -1,0 +1,42 @@
+<div class="counter-container">
+  <h1>Countdown Timer</h1>
+  <div class="timer-display">
+    <div class="time-unit">
+      <span class="time-value">{{ getPaddedValue(hours) }}</span>
+      <span class="unit-label">Hours</span>
+    </div>
+    <span class="colon">:</span>
+    <div class="time-unit">
+      <span class="time-value">{{ getPaddedValue(minutes) }}</span>
+      <span class="unit-label">Minutes</span>
+    </div>
+    <span class="colon">:</span>
+    <div class="time-unit">
+      <span class="time-value">{{ getPaddedValue(seconds) }}</span>
+      <span class="unit-label">Seconds</span>
+    </div>
+  </div>
+
+  <div class="controls">
+    <div class="time-control">
+      <button class="btn-minus" (click)="decrementHours()">−</button>
+      <span>Hours</span>
+      <button class="btn-plus" (click)="incrementHours()">+</button>
+    </div>
+    <div class="time-control">
+      <button class="btn-minus" (click)="decrementMinutes()">−</button>
+      <span>Minutes</span>
+      <button class="btn-plus" (click)="incrementMinutes()">+</button>
+    </div>
+    <div class="time-control">
+      <button class="btn-minus" (click)="decrementSeconds()">−</button>
+      <span>Seconds</span>
+      <button class="btn-plus" (click)="incrementSeconds()">+</button>
+    </div>
+  </div>
+
+  <button [class.running]="isRunning" class="toggle-btn" (click)="toggleTimer()">
+    {{ isRunning ? 'Pause' : 'Start' }}
+  </button>
+</div>
+

@@ -1,0 +1,15 @@
+<main class="dashboard-main">
+  <div class="dashboard-container">
+    <header class="dashboard-header">
+      <h1>{{ title() }}</h1>
+      <p>Monitor Bitcoin prices and countdown timer in real-time</p>
+    </header>
+
+    <section class="dashboard-content">
+      <app-counter></app-counter>
+      <app-bitcoin-prices></app-bitcoin-prices>
+    </section>
+  </div>
+</main>
+
+<router-outlet />

@@ -1,0 +1,22 @@
+<div class="bitcoin-prices-container">
+  <h2>Bitcoin Prices</h2>
+  <div class="prices-grid" [class.highlighted]="isHighlighted()">
+    <div class="price-card">
+      <div class="currency-symbol">$</div>
+      <div class="price-value">{{ formatPrice(bitcoinPrice?.USD || 0) }}</div>
+      <div class="currency-code">USD</div>
+    </div>
+    <div class="price-card">
+      <div class="currency-symbol">£</div>
+      <div class="price-value">{{ formatPrice(bitcoinPrice?.GBP || 0) }}</div>
+      <div class="currency-code">GBP</div>
+    </div>
+    <div class="price-card">
+      <div class="currency-symbol">€</div>
+      <div class="price-value">{{ formatPrice(bitcoinPrice?.EUR || 0) }}</div>
+      <div class="currency-code">EUR</div>
+    </div>
+  </div>
+  <p class="refresh-text">Refreshing every 5 seconds...</p>
+</div>
+
